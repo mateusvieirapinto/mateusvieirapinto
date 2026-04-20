@@ -1,7 +1,7 @@
 # Bem-vindo ao meu GitHub
 
 
-Sou especialista em **monitoramento e observabilidade e aprendiz em desenvolvimento**, atuando com soluções reais em ambientes de produção.
+Sou especialista em **monitoramento e observabilidade com Zabbix e Grafana; e aprendiz em desenvolvimento**.
 
 Atualmente estou evoluindo no **desenvolvimento frontend**, aprofundando meus conhecimentos em:
 
