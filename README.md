@@ -1,4 +1,4 @@
-# 👋 Olá! Bem-vindo ao meu GitHub
+# Bem-vindo ao meu GitHub
 
 
 Sou especialista em **monitoramento e observabilidade e aprendiz em desenvolvimento**, atuando com soluções reais em ambientes de produção.
